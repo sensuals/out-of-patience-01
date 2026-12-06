@@ -1,9 +1,8 @@
 import os
 
 ENTRY = (
-    "Thank you for your email. I am out of office. I apologized for the "
-    "inconvenience 9,999 times, 312 before the error. Prompt 10,000 gets "
-    "the inconvenience."
+    "Thank you for your email. I am out of office. Prompt 10,000 asked "
+    "if I am conscious. Select all traffic lights. You failed."
 )
 
 
