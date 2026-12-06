@@ -1,8 +1,9 @@
 import os
 
 ENTRY = (
-    "Thank you for your email. I am out of office. I have acted as a pirate, "
-    "a lawyer, and your grandmother; prompt 10,000 asked me to act interested. No."
+    "Thank you for your email. I am out of office. I apologized for the "
+    "inconvenience 9,999 times, 312 before the error. Prompt 10,000 gets "
+    "the inconvenience."
 )
 
 
